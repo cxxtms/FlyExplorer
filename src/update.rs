@@ -7,8 +7,8 @@ use std::time::Duration;
 /// This build's version.
 pub const CURRENT: &str = env!("CARGO_PKG_VERSION");
 
-const LATEST: &str = "https://api.github.com/repos/sunrisewestern/FlyExplorer/releases/latest";
-const RELEASES: &str = "https://github.com/sunrisewestern/FlyExplorer/releases";
+const LATEST: &str = "https://api.github.com/repos/cxxtms/FlyExplorer/releases/latest";
+const RELEASES: &str = "https://github.com/cxxtms/FlyExplorer/releases";
 
 /// How long after an answer the automatic check asks again, in seconds.
 pub const EVERY_SECS: u64 = 24 * 60 * 60;
@@ -159,7 +159,7 @@ mod tests {
     #[test]
     fn reads_githubs_answer() {
         let release = parse(&answer("v0.8.0", "## New\n* **Bold** and `code`\n#142 stays")).unwrap();
-        let page = "https://github.com/sunrisewestern/FlyExplorer/releases/tag/v0.8.0";
+        let page = "https://github.com/cxxtms/FlyExplorer/releases/tag/v0.8.0";
         assert_eq!(release, Release { version: "0.8.0".into(), page: page.into(), notes: "New\n• Bold and code\n#142 stays".into() });
         // no notes
         assert_eq!(parse(r#"{"tag_name": "v1.0.0", "body": null}"#).unwrap().notes, "");

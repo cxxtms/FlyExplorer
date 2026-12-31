@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/sunrisewestern/FlyExplorer/releases">Download Latest Release (macOS)</a>
+  <a href="https://github.com/cxxtms/FlyExplorer/releases">Download Latest Release (macOS)</a>
 </p>
 
 ---
@@ -65,7 +65,7 @@
 
 Requires **macOS 11.0 or later** (Apple Silicon `arm64` builds provided on GitHub Releases).
 
-1. Download `FlyExplorer-<version>-arm64.dmg` (or `.app.zip`) from the [Releases](https://github.com/sunrisewestern/FlyExplorer/releases) page.
+1. Download `FlyExplorer-<version>-arm64.dmg` (or `.app.zip`) from the [Releases](https://github.com/cxxtms/FlyExplorer/releases) page.
 2. Drag `FlyExplorer.app` to **Applications**.
 3. Open `FlyExplorer.app`. The first time, macOS says *Apple could not verify "FlyExplorer.app" is free of malware*, because release builds are self-signed rather than notarized with an Apple Developer ID. Allow it once:
    1. Click **Done** in the warning (not Move to Trash).
